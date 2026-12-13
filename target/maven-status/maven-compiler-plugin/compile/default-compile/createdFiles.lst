@@ -1,0 +1,10 @@
+com\photostudio\model\ImageItem.class
+com\photostudio\ui\MainFrame.class
+com\photostudio\service\HistoryManager$GraphicsProvider.class
+com\photostudio\ui\EditorControlsPanel.class
+com\photostudio\ui\ImageCanvas.class
+com\photostudio\service\ImageEditor.class
+com\photostudio\service\HistoryManager.class
+com\photostudio\Main.class
+com\photostudio\ui\GalleryPanel$GalleryCellRenderer.class
+com\photostudio\ui\GalleryPanel.class
